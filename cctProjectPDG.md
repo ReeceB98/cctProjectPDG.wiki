@@ -63,6 +63,9 @@ _The grid layout in The Binding of Issac._
 ### Enemies
 * Alien that chases the player to inflict damage.
 * A Boss Alien similar to the normal Alien with more health.
+
+***
+
 ## Art and Audio Style and Assets
 ### Art
 * Pixel Art
@@ -73,8 +76,19 @@ _The grid layout in The Binding of Issac._
 * Itch.io
 * Kenney
 * Humble
+
+***
+
 ## User Interface Design
+* Health Bar
+* Items and the amount of items
+* Mini map
+***
+
 ## Audience
+* Made for people who like rogue-like top-down shooters with the theming of Sci-Fi.
+***
+
 # Technical Design Document
 ## Engine and Technology Choices
 ## Database Structure and Data Management
