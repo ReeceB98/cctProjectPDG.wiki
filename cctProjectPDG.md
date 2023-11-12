@@ -91,6 +91,11 @@ _The grid layout in The Binding of Issac._
 
 # Technical Design Document
 ## Engine and Technology Choices
+### Unity Engine ver.2022.3.6f1
+The Unity Engine will be used to help with building the dissertation game project.
+This Engine was chosen because it allows to create 2-D environments which are needed to make a game similar to The Binding of Issac.
+ 
+
 ## Database Structure and Data Management
 ## Tools and Software used for Development
 ## Game Architecture, Including Components and Systems
