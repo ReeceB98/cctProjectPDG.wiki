@@ -127,6 +127,13 @@ _The data needed for the room to procedurally generate._
 
 **The "Room Manager" Script**
 
+The room manager script contains the Issac algoorithm to procedurally generate the grid-map full of rooms.
+The script is applied to an empty game object called room manager as a component.
 
+![image](https://github.com/ReeceB98/cctProjectPDG/assets/92160446/903b961a-569a-43c7-b147-eea21a36e456)
+
+_The room manager script and its values added to room manager game object._
+
+The StartRoomGenerationFromRoom function is used to generate the starting room of the dungeon in the middle of the map. This done by adding the starting normal room index to the first of a queue and placing that room index in the middle of the room grid array which would be (5,5) for the instance of this project/artefact. 
 
 ## Hardware Requirements and Optimization Strategies
