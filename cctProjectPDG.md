@@ -134,10 +134,28 @@ The script is applied to an empty game object called room manager as a component
 
 _The room manager script and its values added to room manager game object._
 
-The StartRoomGenerationFromRoom function is used to generate the starting room of the dungeon in the middle of the map. This done by adding the starting normal room index to the first of a queue and placing that room index in the middle of the room grid array which would be (5,5) for the instance of this project/artefact. Then the starting normal room prefab can be instantiated (spawned) on the grid-map and add the room index to the list of room prefab game objects. 
+**Start**
+
+The StartRoomGenerationFromRoom function is used to generate the starting room of the dungeon in the middle of the map. This done by adding the starting normal room index to the first of a queue and placing that room index in the middle of the room grid array which would be (5,5) for the instance of this project/artefact. Then the starting normal room prefab can be instantiated (spawned) on the grid-map and add the room index to the list of room prefab game objects. This function is placed in the monobehaviour start function in Unity.
+
+![image](https://github.com/ReeceB98/cctProjectPDG/assets/92160446/60914ac5-e372-4254-b8d4-096f83f6e7f1)
 
 ![image](https://github.com/ReeceB98/cctProjectPDG/assets/92160446/5e0c6e09-1fd9-4ead-be2a-b408f3517aca)
 
 _The start room generation function to help spawn the starting room on grid-map._
+
+The GetPositionFromGridIndex function within the StartRoomGenerationFromRoom function is used to calculate the position of the roomIndex on to the grid-map to allow randomization maps.
+
+![image](https://github.com/ReeceB98/cctProjectPDG/assets/92160446/062409c2-a0f0-42ad-9805-9fc1dd7f07ac)
+
+_The GetPositionFromGridIndex function._
+
+**Update**
+
+In the Unity update function, this is where the algorithm happens each frame to make the dungeon grid-map to take shame in run-time. It shows the conditions of the procedural dungeon generation, such as when it generates rooms, when the generation is complete, and when it needs to be regenerated again due to issues with the algorithm.
+
+![image](https://github.com/ReeceB98/cctProjectPDG/assets/92160446/9e029acd-8502-4c35-b349-ad5ab6ef5fb7)
+
+_The Update function performing the procedural dungeon generation._
 
 ## Hardware Requirements and Optimization Strategies
