@@ -100,4 +100,33 @@ This Engine was chosen because it allows to create 2-D environments which are ne
 ## Tools and Software used for Development
 ## Game Architecture, Including Components and Systems
 ## Algorithms and Technical Solutions
+### The Issac Algorithm
+The Issac algorithm (which was named that due to the algorithm not having an official name because it is not documented anywhere) is the algorithm that is used to create the grid-based dungeon map seen in The Binding of Issac. Issac also takes inspiration from the dungeons from the Zelda series. To get an understanding on how this would work in Unity 2022 the algorithm would need to be broke down into small chunks to manage with implementation.
+
+**The Normal Room Template**
+
+To start with a normal room game object is needed to create the rooms that will procedurally generate on the grid-map. This is done by creating an empty game object that contain child game objects of walls and doors that are created with square sprites. The nomral room game object would also need to be prefabbed in order to be instantiated (spawned) in script when procedurally generated.
+
+![image](https://github.com/ReeceB98/cctProjectPDG/assets/92160446/3d0056c6-66cb-4301-9f83-a2f3ce5943da)
+
+_A normal room prefab with the doors and walls._
+
+**The "Room" Script**
+
+The room script is used to store the data of the room such as, the doors and the index that is used place the room in a random location on the grid-map to produce the procedural effect. The script is applied to the prefab normal room as a component.
+
+![image](https://github.com/ReeceB98/cctProjectPDG/assets/92160446/3638281f-ff3c-4b68-9635-00bdf8831821)
+
+_The Room script component showing the access to doors for the room._
+
+The room index allows rooms to be placed on the grid-map at random and also getting the data needed to open the doors in directions of the adjacent rooms next to that room. The open door function contains conditions of what door should be opened based on its location on the grid-map.
+
+![image](https://github.com/ReeceB98/cctProjectPDG/assets/92160446/fbf97a7f-828f-494c-9f1a-e222f29983ec)
+
+_The data needed for the room to procedurally generate._
+
+**The "Room Manager" Script**
+
+
+
 ## Hardware Requirements and Optimization Strategies
