@@ -158,4 +158,10 @@ In the Unity update function, this is where the algorithm happens each frame to 
 
 _The Update function performing the procedural dungeon generation._
 
+The TryGenerateRoom function is similar to the starting room function as it continue to generate rooms after the starting room but has conditions that make it stop generating a room in a specific direction.
+
+![image](https://github.com/ReeceB98/cctProjectPDG/assets/92160446/f7c272d1-98cd-4679-935f-42fc7d44caae)
+
+_The TryGenerateRoom function._
+
 ## Hardware Requirements and Optimization Strategies
