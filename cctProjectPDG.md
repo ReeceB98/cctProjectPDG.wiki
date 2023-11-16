@@ -134,6 +134,6 @@ The script is applied to an empty game object called room manager as a component
 
 _The room manager script and its values added to room manager game object._
 
-The StartRoomGenerationFromRoom function is used to generate the starting room of the dungeon in the middle of the map. This done by adding the starting normal room index to the first of a queue and placing that room index in the middle of the room grid array which would be (5,5) for the instance of this project/artefact. 
+The StartRoomGenerationFromRoom function is used to generate the starting room of the dungeon in the middle of the map. This done by adding the starting normal room index to the first of a queue and placing that room index in the middle of the room grid array which would be (5,5) for the instance of this project/artefact. Then the starting normal room prefab can be instantiated (spawned) on the grid-map and add the room index to the list of room prefab game objects. 
 
 ## Hardware Requirements and Optimization Strategies
